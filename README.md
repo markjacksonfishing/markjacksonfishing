@@ -118,7 +118,9 @@ More on [Hugging Face](https://huggingface.co/anuclei) and [GitHub](https://gith
     <tr>
       <td><strong>Certifications</strong></td>
       <td>
-        - Exam Developer: Certified Backstage Associate – <a href="https://www.credly.com/badges/1b5a6de3-e6d9-452b-8752-ff8687a94d3a">View Certification</a>
+        - Exam Developer: Certified Backstage Associate – <a href="https://www.credly.com/badges/1b5a6de3-e6d9-452b-8752-ff8687a94d3a">View Certification</a><br>
+        - CCIE #4736<br>
+        - Certified Kubernetes Application Developer (CKAD)
       </td>
     </tr>
     <tr>
