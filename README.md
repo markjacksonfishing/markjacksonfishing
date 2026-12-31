@@ -118,7 +118,11 @@ More on [Hugging Face](https://huggingface.co/anuclei) and [GitHub](https://gith
     <tr>
       <td><strong>Certifications</strong></td>
       <td>
-        - Exam Developer: Certified Backstage Associate – <a href="https://www.credly.com/badges/1b5a6de3-e6d9-452b-8752-ff8687a94d3a">View Certification</a>
+        - Exam Developer: Certified Backstage Associate – <a href="https://www.credly.com/badges/1b5a6de3-e6d9-452b-8752-ff8687a94d3a">View Certification</a><br>
+        - CCIE #4736<br>
+        - <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/">Certified Kubernetes Administrator (CKA)</a><br>
+        - <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/">Certified Kubernetes Application Developer (CKAD)</a><br>
+        - <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/">Certified Kubernetes Security Specialist (CKS)</a>
       </td>
     </tr>
     <tr>
