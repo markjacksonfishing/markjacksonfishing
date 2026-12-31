@@ -36,7 +36,7 @@ Underneath that is 20+ years of platform and infrastructure engineering, so I ca
 
 [What Claude sent to Sift, and what my Mac couldn't tell me](./blog/claude-sift-mac-audit.md) · December 31, 2026
 
-I traced 24 tracking requests from Claude Desktop and Chrome, checked what the logs could prove, and turned the findings into five tests for teams deploying AI assistants.
+I audited Claude Desktop, Claude Code, Cowork and Chrome, examining account-linked Sift tracking, remote tools, diagnostic telemetry, system permissions, third-party plugins and local data retention. Includes an evidence-based assessment and practical enterprise AI governance tests.
 
 <div align="center">
   <h2>Foundation</h2>
