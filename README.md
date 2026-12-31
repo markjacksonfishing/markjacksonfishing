@@ -32,6 +32,12 @@ Underneath that is 20+ years of platform and infrastructure engineering, so I ca
   </tr>
 </table>
 
+## Writing
+
+[What Claude sent to Sift, and what my Mac couldn't tell me](./blog/claude-sift-mac-audit.md) · December 31, 2026
+
+I traced 24 tracking requests from Claude Desktop and Chrome, checked what the logs could prove, and turned the findings into five tests for teams deploying AI assistants.
+
 <div align="center">
   <h2>Foundation</h2>
   <img src="https://img.shields.io/badge/Security-Compliance-B22222?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security & Compliance" />
