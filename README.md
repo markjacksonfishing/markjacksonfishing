@@ -57,17 +57,22 @@ More on [Hugging Face](https://huggingface.co/anuclei) and [GitHub](https://gith
 <div align="center">
   <h2>Foundation</h2>
   <img src="https://img.shields.io/badge/Security-Compliance-B22222?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security & Compliance" />
-  <img src="https://img.shields.io/badge/AI%20Governance-Risk-6A0DAD?style=for-the-badge&logo=openai&logoColor=white" alt="AI Governance" />
+  <img src="https://img.shields.io/badge/AI%20Governance-Risk-6A0DAD?style=for-the-badge" alt="AI Governance" />
+  <img src="https://img.shields.io/badge/Agent%20Security-Controls-8B0000?style=for-the-badge" alt="Agent Security" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-Probes-6A0DAD?style=for-the-badge" alt="LLM Evaluation" />
   <img src="https://img.shields.io/badge/Kubernetes-Orchestration-blue?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Terraform-IaC-623CE4?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Azure-Cloud-blue?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Go-1.19-blue?style=for-the-badge&logo=go&logoColor=white" alt="Golang" />
-  <img src="https://img.shields.io/badge/Python-3.9-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-Cloud-blue?style=for-the-badge" alt="Azure" />
+  <img src="https://img.shields.io/badge/Go-CLI%20Tools-blue?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-Scripting-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-Web-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-Web-black?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-Automation-green?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Docker-Containerization-blue?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-Database-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Modeling-important?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-Datasets-FFB000?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" />
 </div>
 
 <div align="center">
