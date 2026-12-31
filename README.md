@@ -38,6 +38,22 @@ Underneath that is 20+ years of platform and infrastructure engineering, so I ca
 
 I audited Claude Desktop, Claude Code, Cowork and Chrome, examining account-linked Sift tracking, remote tools, diagnostic telemetry, system permissions, third-party plugins and local data retention. Includes an evidence-based assessment and practical enterprise AI governance tests.
 
+[Same Record, Different Layout: What Five Prompt-Injection Guards Flagged](https://www.anuclei.com/blog/same-record-different-layout) · December 31, 2026
+
+I ran five open prompt-injection classifiers over a small probe set. For three of the five, whether a harmless tool result was flagged depended on how it was laid out. The post gives the counts, what one of the model authors confirmed, and what a small set cannot show.
+
+## Open work
+
+Small, runnable tools and datasets from [Anuclei](https://www.anuclei.com), all open.
+
+- **[decidecheck](https://github.com/anuclei/decidecheck)** tells you how far you can trust a decision model on your own cases, before you let it decide anything without a person looking.
+- **[retaincheck](https://github.com/anuclei/retaincheck)** reports what LLM providers keep from your API requests, for how long, and how to stop it.
+- **[chaincheck](https://github.com/anuclei/chaincheck)** checks whether a hash-chained audit log is still one chain.
+- **[agent-probes](https://huggingface.co/datasets/anuclei/agent-probes)** is a small probe set for pushing on AI agents, with a clean twin beside every planted attack.
+- **[guard-audit](https://huggingface.co/spaces/anuclei/guard-audit)** runs five open prompt-injection classifiers over those probes, with the harness and every result. One of the model authors has reviewed and confirmed the scoring.
+
+More on [Hugging Face](https://huggingface.co/anuclei) and [GitHub](https://github.com/anuclei).
+
 <div align="center">
   <h2>Foundation</h2>
   <img src="https://img.shields.io/badge/Security-Compliance-B22222?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security & Compliance" />
